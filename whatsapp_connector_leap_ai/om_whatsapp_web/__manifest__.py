@@ -1,7 +1,7 @@
 {
     'name': 'WhatsApp Connector Web',
     'version': '2.0.4',
-    'author': 'Leap AI',
+    'author': 'leapai.ai',
     'category': 'Marketing',
     'description': 'Send WhatsApp messages and PDFs from Odoo through WhatsApp Web, open in another tab, with the '
                    'browser extension.\n\n'
@@ -14,7 +14,7 @@
                    'International Corp For Specialized Services\n'
                    'LinkedIn: linkedin.com/in/abdulkaraim-o-385b7a110',
     'summary': 'WhatsApp Web, Send WhatsApp from Odoo, WhatsApp PDF, WhatsApp Invoice, WhatsApp without API',
-    'maintainer': 'Leap AI',
+    'maintainer': 'leapai.ai',
     'support': 'sales@leapai.ai',
     'website': 'https://leapai.ai',
     'license': 'LGPL-3',

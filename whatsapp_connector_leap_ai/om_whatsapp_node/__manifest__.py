@@ -1,7 +1,7 @@
 {
     'name': 'WhatsApp Connector Server Session',
     'version': '1.0.1',
-    'author': 'Leap AI',
+    'author': 'leapai.ai',
     'category': 'Marketing',
     'description': 'Connect a WhatsApp number by scanning a QR code shown directly in Odoo, with no browser '
                    'extension to install: the server itself keeps the WhatsApp Web session (via a local Node.js '
@@ -9,7 +9,7 @@
                    'Important: this uses an unofficial WhatsApp Web client, not the official WhatsApp Business '
                    'API. It is not endorsed by WhatsApp/Meta and the connected number can be banned for '
                    'automation that looks abusive. Use at your own risk; the "WhatsApp Web" (browser extension) '
-                   'or "Click to Chat" providers of WhatsApp Connector Base Leap AI/Web remain the safer options.\n\n'
+                   'or "Click to Chat" providers of WhatsApp Connector Base leapai.ai/Web remain the safer options.\n\n'
                    'Contact & Support\n'
                    'Location: King Abdulaziz Branch Road, Riyadh, Saudi Arabia\n'
                    'Email: sales@leapai.ai\n'
@@ -19,7 +19,7 @@
                    'International Corp For Specialized Services\n'
                    'LinkedIn: linkedin.com/in/abdulkaraim-o-385b7a110',
     'summary': 'WhatsApp QR code in Odoo, no browser extension, server-side session (unofficial, use at your own risk)',
-    'maintainer': 'Leap AI',
+    'maintainer': 'leapai.ai',
     'support': 'sales@leapai.ai',
     'website': 'https://leapai.ai',
     'license': 'LGPL-3',

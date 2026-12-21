@@ -1,7 +1,7 @@
 {
     'name': 'Social Inbox',
     'version': '1.0.4',
-    'author': 'Leap AI',
+    'author': 'leapai.ai',
     'category': 'Marketing',
     'description': 'One inbox in Discuss for the chats of your customers: accounts, contacts, conversations, '
                    'message status, receipts and reactions, ready for any messaging channel and provider.\n\n'
@@ -14,7 +14,7 @@
                    'International Corp For Specialized Services\n'
                    'LinkedIn: linkedin.com/in/abdulkaraim-o-385b7a110',
     'summary': 'Social Inbox, Omnichannel Inbox, Customer Chats, Conversations in Discuss, Messaging Base',
-    'maintainer': 'Leap AI',
+    'maintainer': 'leapai.ai',
     'support': 'sales@leapai.ai',
     'website': 'https://leapai.ai',
     'license': 'LGPL-3',

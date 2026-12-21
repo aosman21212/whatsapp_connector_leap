@@ -1,7 +1,7 @@
 {
-    'name': 'WhatsApp Connector Base Leap AI',
+    'name': 'WhatsApp Connector Base leapai.ai',
     'version': '2.0.6',
-    'author': 'Leap AI',
+    'author': 'leapai.ai',
     'category': 'Marketing',
     'description': 'WhatsApp in the Social Inbox: templates, composer and messages for any document, ready for any '
                    'WhatsApp provider.\n\n'
@@ -14,7 +14,7 @@
                    'International Corp For Specialized Services\n'
                    'LinkedIn: linkedin.com/in/abdulkaraim-o-385b7a110',
     'summary': 'WhatsApp, WhatsApp Templates, Send WhatsApp, WhatsApp Message Log, Click to Chat',
-    'maintainer': 'Leap AI',
+    'maintainer': 'leapai.ai',
     'support': 'sales@leapai.ai',
     'website': 'https://leapai.ai',
     'license': 'LGPL-3',
