@@ -1,0 +1,12 @@
+{
+  "name": "om-whatsapp-node-bridge",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Local-only HTTP bridge between Odoo (leap_whatsapp_node) and a server-side WhatsApp Web session (Baileys). Spawned and supervised by the om.social.account watchdog cron; never exposed publicly.",
+  "main": "server.js",
+  "license": "LGPL-3.0-or-later",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.2.4",
+    "qrcode": "^1.5.4"
+  }
+}

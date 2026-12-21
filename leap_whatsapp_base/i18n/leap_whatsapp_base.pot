@@ -1,0 +1,690 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* leap_whatsapp_base
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 18:13+0000\n"
+"PO-Revision-Date: 2026-11-27 18:13+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: leap_whatsapp_base
+#. odoo-python
+#: code:addons/leap_whatsapp_base/wizard/om_whatsapp_composer.py:0
+msgid "%(record)s has no chatter and no contact to log the message on."
+msgstr ""
+
+#. module: leap_whatsapp_base
+#. odoo-python
+#: code:addons/leap_whatsapp_base/models/om_social_account.py:0
+msgid "(The file could not be read from WhatsApp: %(reason)s)"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model_terms:ir.ui.view,arch_db:leap_whatsapp_base.om_whatsapp_composer_view_form
+msgid ""
+".\n"
+"                    <span invisible=\"not template_id\">The template is filled in for each of them.</span>"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#. odoo-python
+#: code:addons/leap_whatsapp_base/models/ir_actions_server.py:0
+msgid "A WhatsApp is sent from a document with a chatter."
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model_terms:ir.actions.act_window,help:leap_whatsapp_base.om_whatsapp_template_action
+msgid ""
+"A template is the text sent for one kind of document, filled with its "
+"values."
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_composer__account_id
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_template__account_id
+#: model_terms:ir.ui.view,arch_db:leap_whatsapp_base.ir_actions_server_view_form_om_whatsapp
+msgid "Account"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_template__active
+msgid "Active"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model_terms:ir.ui.view,arch_db:leap_whatsapp_base.om_whatsapp_template_view_form
+msgid "Add Action Menu"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_composer__address
+msgid "Address"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:res.groups,name:leap_whatsapp_base.group_om_whatsapp_manager
+msgid "Administrator"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_template__model_id
+#: model_terms:ir.ui.view,arch_db:leap_whatsapp_base.om_whatsapp_template_view_search
+msgid "Applies to"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model_terms:ir.ui.view,arch_db:leap_whatsapp_base.om_whatsapp_template_view_form
+#: model_terms:ir.ui.view,arch_db:leap_whatsapp_base.om_whatsapp_template_view_search
+msgid "Archived"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_composer__attach_report
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_template__report_id
+msgid "Attach Report"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_composer__attachment_ids
+msgid "Attachments"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#. odoo-python
+#: code:addons/leap_whatsapp_base/models/om_social_account.py:0
+msgid "Audio"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_template__body
+msgid "Body"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_composer__can_send_files
+msgid "Can Send Files"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model_terms:ir.ui.view,arch_db:leap_whatsapp_base.ir_actions_server_view_form_om_whatsapp
+msgid "Choose a template..."
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields.selection,name:leap_whatsapp_base.selection__om_social_account__provider__link
+msgid "Click to Chat"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_template__company_id
+msgid "Company"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model,name:leap_whatsapp_base.model_res_partner
+msgid "Contact"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model_terms:ir.actions.act_window,help:leap_whatsapp_base.om_whatsapp_template_action
+msgid "Create a WhatsApp template"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_composer__create_uid
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_template__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_composer__create_date
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_template__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model_terms:ir.ui.view,arch_db:leap_whatsapp_base.om_whatsapp_composer_view_form
+msgid "Discard"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model,name:leap_whatsapp_base.model_discuss_channel
+msgid "Discussion Channel"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_discuss_channel__display_name
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_ir_actions_server__display_name
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_mail_message__display_name
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_mail_notification__display_name
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_mail_thread__display_name
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_social_account__display_name
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_composer__display_name
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_template__display_name
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_res_partner__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,help:leap_whatsapp_base.field_om_whatsapp_composer__use_exclusion_list
+msgid "Do not send to the numbers of the phone blacklist."
+msgstr ""
+
+#. module: leap_whatsapp_base
+#. odoo-python
+#: code:addons/leap_whatsapp_base/models/om_social_account.py:0
+#: code:addons/leap_whatsapp_base/models/om_whatsapp_template.py:0
+msgid "Document"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_composer__res_ids
+msgid "Document IDs"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_composer__res_model
+msgid "Document Model"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model,name:leap_whatsapp_base.model_mail_thread
+msgid "Email Thread"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#. odoo-javascript
+#: code:addons/leap_whatsapp_base/static/src/phone_field/phone_field.js:0
+msgid "Enable WhatsApp"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_mail_notification__failure_type
+msgid "Failure type"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:om.whatsapp.template,body:leap_whatsapp_base.om_whatsapp_template_demo_greeting
+msgid ""
+"Hello {{ object.name }}, welcome! I am {{ user.name }}, your contact at {{ "
+"user.company_id.name }}. Write to us here whenever you need anything."
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model_terms:ir.ui.view,arch_db:leap_whatsapp_base.om_whatsapp_template_view_form
+msgid "Hello {{ object.partner_id.name }}, ..."
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:om.whatsapp.template,body:leap_whatsapp_base.om_whatsapp_template_demo_app
+msgid ""
+"Hi {{ object.name }}, hurray! I have found a free, cool app for WhatsApp in "
+"Odoo. Check it out in the apps soon: "
+"https://apps.odoo.com/apps/modules/20.0/leap_whatsapp_web"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:om.whatsapp.template,body:leap_whatsapp_base.om_whatsapp_template_demo_meeting
+msgid ""
+"Hi {{ object.name }}, thank you for your time today. I will send you our "
+"proposal by tomorrow."
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_discuss_channel__id
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_ir_actions_server__id
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_mail_message__id
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_mail_notification__id
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_mail_thread__id
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_social_account__id
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_composer__id
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_template__id
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_res_partner__id
+msgid "ID"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_template__lang
+msgid "Language"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_composer__write_uid
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_template__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_composer__write_date
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_template__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:res.groups,comment:leap_whatsapp_base.group_om_whatsapp_manager
+msgid "Manages the WhatsApp accounts and templates, and sees every message."
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:om.whatsapp.template,name:leap_whatsapp_base.om_whatsapp_template_demo_meeting
+msgid "Meeting Follow-up"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model,name:leap_whatsapp_base.model_mail_message
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_composer__body
+#: model_terms:ir.ui.view,arch_db:leap_whatsapp_base.om_whatsapp_template_view_form
+msgid "Message"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model,name:leap_whatsapp_base.model_mail_notification
+msgid "Message Notification"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_template__model
+msgid "Model"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_template__name
+msgid "Name"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:res.groups.privilege,placeholder:leap_whatsapp_base.res_groups_privilege_whatsapp
+msgid "No"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields.selection,name:leap_whatsapp_base.selection__mail_notification__failure_type__om_whatsapp_number
+msgid "No Valid Number"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#. odoo-python
+#: code:addons/leap_whatsapp_base/wizard/om_whatsapp_composer.py:0
+msgid "No valid number"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_composer__number
+msgid "Number"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields.selection,name:leap_whatsapp_base.selection__mail_notification__failure_type__om_whatsapp_optout
+msgid "Number Opted Out"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#. odoo-python
+#: code:addons/leap_whatsapp_base/wizard/om_whatsapp_composer.py:0
+msgid "Number is opted out"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,help:leap_whatsapp_base.field_om_whatsapp_template__account_id
+msgid ""
+"Only offered when sending from this account. Leave empty to use it with "
+"every account."
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,help:leap_whatsapp_base.field_om_whatsapp_template__lang
+msgid ""
+"Optional translation language (ISO code) to select when sending out an "
+"email. If not set, the main partner's language will be used. This should "
+"usually be a placeholder expression that provides the appropriate language, "
+"e.g. {{ object.partner_id.lang }}."
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_composer__partner_id
+msgid "Partner"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#. odoo-python
+#: code:addons/leap_whatsapp_base/models/om_social_account.py:0
+msgid "Picture"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_template__preview
+msgid "Preview"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,help:leap_whatsapp_base.field_om_whatsapp_template__report_id
+msgid ""
+"Printed as a PDF and sent with the message, by the providers that send "
+"files."
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_social_account__provider
+msgid "Provider"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_composer__recipient_invalid_count
+msgid "Recipient Invalid Count"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_composer__recipient_valid_count
+msgid "Recipient Valid Count"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model_terms:ir.ui.view,arch_db:leap_whatsapp_base.om_whatsapp_template_view_form
+msgid "Remove Action Menu"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_template__render_model
+msgid "Rendering Model"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#. odoo-python
+#: code:addons/leap_whatsapp_base/models/om_whatsapp_template.py:0
+msgid "Report"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_composer__res_count
+msgid "Res Count"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model_terms:ir.ui.view,arch_db:leap_whatsapp_base.om_whatsapp_composer_view_form
+msgid "Send"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#. odoo-javascript
+#. odoo-python
+#: code:addons/leap_whatsapp_base/models/res_partner.py:0
+#: code:addons/leap_whatsapp_base/static/src/whatsapp_composer.js:0
+#: model:ir.actions.act_window,name:leap_whatsapp_base.om_whatsapp_composer_action
+#: model:ir.actions.server,name:leap_whatsapp_base.res_partner_action_om_whatsapp_send
+#: model:ir.model,name:leap_whatsapp_base.model_om_whatsapp_composer
+#: model:ir.model.fields.selection,name:leap_whatsapp_base.selection__ir_actions_server__state__om_whatsapp
+#: model_terms:ir.ui.view,arch_db:leap_whatsapp_base.om_whatsapp_composer_view_form
+msgid "Send WhatsApp"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#. odoo-python
+#: code:addons/leap_whatsapp_base/models/ir_actions_server.py:0
+msgid "Send WhatsApp %(template_name)s"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#. odoo-python
+#: code:addons/leap_whatsapp_base/models/om_whatsapp_template.py:0
+msgid "Send WhatsApp (%s)"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#. odoo-javascript
+#: code:addons/leap_whatsapp_base/static/src/chatter/chatter.xml:0
+msgid "Send a WhatsApp message"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:res.groups,comment:leap_whatsapp_base.group_om_whatsapp_user
+msgid ""
+"Sends WhatsApp messages from the accounts allowed to them, and sees the "
+"WhatsApp messages of the documents they can read."
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_composer__can_send_user_id
+msgid "Sends to User IDs"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model,name:leap_whatsapp_base.model_ir_actions_server
+msgid "Server Action"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:om.whatsapp.template,name:leap_whatsapp_base.om_whatsapp_template_demo_app
+msgid "Share the WhatsApp App"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model_terms:ir.ui.view,arch_db:leap_whatsapp_base.om_whatsapp_template_view_form
+msgid "Show the template in the Action menu of its documents."
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_template__sidebar_action_id
+msgid "Sidebar Action"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_composer__use_exclusion_list
+msgid "Skip Opted-out Numbers"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model,name:leap_whatsapp_base.model_om_social_account
+msgid "Social Account"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#. odoo-python
+#: code:addons/leap_whatsapp_base/models/om_social_account.py:0
+msgid "Sticker"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_composer__template_id
+#: model_terms:ir.ui.view,arch_db:leap_whatsapp_base.ir_actions_server_view_form_om_whatsapp
+msgid "Template"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.ui.menu,name:leap_whatsapp_base.om_whatsapp_menu_templates
+msgid "Templates"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#. odoo-python
+#: code:addons/leap_whatsapp_base/models/ir_actions_server.py:0
+msgid "The WhatsApp template of %(action)s is not for this model."
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,help:leap_whatsapp_base.field_ir_actions_server__om_whatsapp_account_id
+#: model:ir.model.fields,help:leap_whatsapp_base.field_ir_cron__om_whatsapp_account_id
+msgid ""
+"The account to send from. Empty: the one of the template, else the one of "
+"the user who triggers it."
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,help:leap_whatsapp_base.field_om_whatsapp_composer__address
+msgid "The address of the customer in the channel of the account."
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,help:leap_whatsapp_base.field_om_whatsapp_composer__om_whatsapp_user_id
+msgid ""
+"The contact has no number: the message goes to the id WhatsApp gives them "
+"for your business."
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,help:leap_whatsapp_base.field_om_social_account__phone
+msgid "The number this account sends from, shown to the users."
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model_terms:ir.ui.view,arch_db:leap_whatsapp_base.ir_actions_server_view_form_om_whatsapp
+msgid "The one of the template, or of the user"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,help:leap_whatsapp_base.field_mail_mail__om_whatsapp_template_id
+#: model:ir.model.fields,help:leap_whatsapp_base.field_mail_message__om_whatsapp_template_id
+msgid ""
+"The template the message was made from: a provider whose templates are "
+"approved upstream sends that."
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_ir_actions_server__state
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_ir_cron__state
+msgid "Type"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,help:leap_whatsapp_base.field_ir_actions_server__state
+#: model:ir.model.fields,help:leap_whatsapp_base.field_ir_cron__state
+msgid ""
+"Type of server action. The following values are available:\n"
+"- 'Update a Record': update the values of a record\n"
+"- 'Create Activity': create an activity (Discuss)\n"
+"- 'Send Email': post a message, a note or send an email (Discuss)\n"
+"- 'Send SMS': send SMS, log them on documents (SMS)- 'Add/Remove Followers': add or remove followers to a record (Discuss)\n"
+"- 'Create Record': create a new record with new values\n"
+"- 'Execute Code': a block of Python code that will be executed\n"
+"- 'Send Webhook Notification': send a POST request to an external system, also known as a Webhook\n"
+"- 'Multi Actions': define an action that triggers several other server actions\n"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model_terms:ir.ui.view,arch_db:leap_whatsapp_base.om_whatsapp_template_view_form
+msgid ""
+"Use {{ object.field }} to insert a value of the document; *bold*, _italic_ "
+"and ~strikethrough~ as in WhatsApp."
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:res.groups,name:leap_whatsapp_base.group_om_whatsapp_user
+msgid "User"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#. odoo-python
+#: code:addons/leap_whatsapp_base/models/om_social_account.py:0
+msgid "Video"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#. odoo-python
+#: code:addons/leap_whatsapp_base/models/om_social_account.py:0
+msgid "Voice message"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:om.whatsapp.template,name:leap_whatsapp_base.om_whatsapp_template_demo_greeting
+msgid "Welcome"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#. odoo-javascript
+#: code:addons/leap_whatsapp_base/static/src/avatar_card/avatar_card.xml:0
+#: code:addons/leap_whatsapp_base/static/src/channel.js:0
+#: code:addons/leap_whatsapp_base/static/src/chatter/chatter.xml:0
+#: code:addons/leap_whatsapp_base/static/src/phone_field/phone_field.js:0
+#: model:ir.ui.menu,name:leap_whatsapp_base.om_whatsapp_menu_root
+#: model:res.groups.privilege,name:leap_whatsapp_base.res_groups_privilege_whatsapp
+msgid "WhatsApp"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_ir_actions_server__om_whatsapp_account_id
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_ir_cron__om_whatsapp_account_id
+msgid "WhatsApp Account"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.module.module,shortdesc:base.module_leap_whatsapp_base
+msgid "WhatsApp Connector Base"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_social_account__phone
+msgid "WhatsApp Number"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model,name:leap_whatsapp_base.model_om_whatsapp_template
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_ir_actions_server__om_whatsapp_template_id
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_ir_cron__om_whatsapp_template_id
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_mail_mail__om_whatsapp_template_id
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_mail_message__om_whatsapp_template_id
+msgid "WhatsApp Template"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.actions.act_window,name:leap_whatsapp_base.om_whatsapp_template_action
+msgid "WhatsApp Templates"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.model.fields,field_description:leap_whatsapp_base.field_om_whatsapp_composer__om_whatsapp_user_id
+msgid "WhatsApp User ID"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.module.module,description:base.module_leap_whatsapp_base
+msgid ""
+"WhatsApp in the Social Inbox: templates, composer and messages for any "
+"document, ready for any WhatsApp provider."
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model:ir.module.module,summary:base.module_leap_whatsapp_base
+msgid ""
+"WhatsApp, WhatsApp Templates, Send WhatsApp, WhatsApp Message Log, Click to "
+"Chat"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#. odoo-python
+#: code:addons/leap_whatsapp_base/wizard/om_whatsapp_composer.py:0
+msgid "Write a message or pick a template."
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model_terms:ir.ui.view,arch_db:leap_whatsapp_base.om_whatsapp_composer_view_form
+msgid "Write your message..."
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model_terms:ir.ui.view,arch_db:leap_whatsapp_base.om_whatsapp_composer_view_form
+msgid ""
+"document(s) with a valid number will get\n"
+"                    the message"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model_terms:ir.ui.view,arch_db:leap_whatsapp_base.om_whatsapp_template_view_form
+msgid "e.g. Invoice Reminder"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model_terms:ir.ui.view,arch_db:leap_whatsapp_base.om_whatsapp_composer_view_form
+msgid "without one are skipped"
+msgstr ""
+
+#. module: leap_whatsapp_base
+#: model_terms:ir.ui.view,arch_db:leap_whatsapp_base.om_whatsapp_template_view_form
+msgid "{{ object.partner_id.lang }}"
+msgstr ""
