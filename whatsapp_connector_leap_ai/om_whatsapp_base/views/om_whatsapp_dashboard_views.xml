@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="om_whatsapp_account_view_kanban" model="ir.ui.view">
+        <field name="name">om.social.account.kanban.whatsapp.dashboard</field>
+        <field name="model">om.social.account</field>
+        <field name="arch" type="xml">
+            <kanban class="o_kanban_dashboard">
+                <templates>
+                    <t t-name="card">
+                        <main>
+                            <div class="d-flex justify-content-between align-items-start">
+                                <field name="name" class="fw-bold fs-5"/>
+                                <field name="connection_status" widget="badge"
+                                       decoration-success="connection_status == 'connected'"
+                                       decoration-danger="connection_status == 'disconnected'"/>
+                            </div>
+                            <div class="text-muted">
+                                <field name="address"/>
+                                <span invisible="not address"> &#183; </span>
+                                <field name="provider"/>
+                            </div>
+                            <footer>
+                                <button name="action_view_messages" type="object" class="btn btn-link px-0">
+                                    <field name="message_count"/> Messages
+                                </button>
+                                <a class="ms-auto" name="%(om_whatsapp_template_action)d" type="action">Templates</a>
+                            </footer>
+                        </main>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+
+    <record id="om_whatsapp_dashboard_action" model="ir.actions.act_window">
+        <field name="name">WhatsApp</field>
+        <field name="res_model">om.social.account</field>
+        <field name="view_mode">kanban,list,form</field>
+        <field name="view_id" ref="om_whatsapp_account_view_kanban"/>
+        <field name="domain">[('channel', '=', 'whatsapp')]</field>
+        <field name="context">{'default_channel': 'whatsapp'}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Connect a WhatsApp number</p>
+            <p>A number or a handle your users answer from, and how its messages reach Odoo.</p>
+        </field>
+    </record>
+</odoo>

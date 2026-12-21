@@ -1,0 +1,6 @@
+## installed by the watchdog cron on first run - never committed (large, rebuildable)
+node_modules/
+package-lock.json
+
+## WhatsApp session credentials - never committed (secrets; lost on rebuild by design)
+.sessions/

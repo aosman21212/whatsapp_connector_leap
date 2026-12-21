@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="om_social_account_view_form_inherit_whatsapp_node" model="ir.ui.view">
+        <field name="name">om.social.account.form.inherit.whatsapp.node</field>
+        <field name="model">om.social.account</field>
+        <field name="inherit_id" ref="om_social_base.om_social_account_view_form"/>
+        <field name="arch" type="xml">
+            <field name="address" position="after">
+                <div class="o_om_whatsapp_node_box border rounded p-3 mb-3" invisible="provider != 'node'">
+                    <field name="om_whatsapp_node_status" invisible="1"/>
+                    <div class="d-flex align-items-start gap-3">
+                        <field name="om_whatsapp_node_qr" widget="image" class="o_om_whatsapp_node_qr"
+                               options="{'size': [160, 160]}"
+                               invisible="om_whatsapp_node_status != 'qr'"/>
+                        <div class="flex-grow-1">
+                            <div class="fw-bold">
+                                <span invisible="om_whatsapp_node_status != 'disconnected'">Not connected yet</span>
+                                <span invisible="om_whatsapp_node_status != 'connecting'">Connecting...</span>
+                                <span invisible="om_whatsapp_node_status != 'qr'">Scan this QR code with WhatsApp on your phone</span>
+                                <span invisible="om_whatsapp_node_status != 'connected'">Connected</span>
+                            </div>
+                            <div class="text-muted" invisible="not om_whatsapp_node_me">
+                                Linked number: <field name="om_whatsapp_node_me" readonly="1"/>
+                            </div>
+                            <div class="text-muted" invisible="not om_whatsapp_node_seen">
+                                Last connected: <field name="om_whatsapp_node_seen" readonly="1"/>
+                            </div>
+                            <div class="text-muted small mt-1">
+                                Unofficial WhatsApp Web session kept by the server. Use at your own risk: it is not
+                                WhatsApp's official API and the number can be banned for automation that looks
+                                abusive.
+                            </div>
+                            <div class="mt-2">
+                                <button name="action_om_whatsapp_node_start" type="object" class="btn btn-primary"
+                                        invisible="om_whatsapp_node_status == 'connected'">Start / Show QR Code</button>
+                                <button name="action_om_whatsapp_node_refresh" type="object" class="btn btn-secondary">Refresh</button>
+                                <button name="action_om_whatsapp_node_logout" type="object" class="btn btn-secondary"
+                                        invisible="om_whatsapp_node_status == 'disconnected'">Log Out</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </field>
+        </field>
+    </record>
+</odoo>

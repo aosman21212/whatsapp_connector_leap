@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="om_whatsapp_menu_root" name="WhatsApp" parent="om_social_base.om_social_menu_root"
+              action="om_whatsapp_dashboard_action" groups="group_om_whatsapp_user" sequence="20"/>
+    <menuitem id="om_whatsapp_menu_templates" name="Templates" parent="om_whatsapp_menu_root"
+              action="om_whatsapp_template_action" sequence="20"/>
+</odoo>
