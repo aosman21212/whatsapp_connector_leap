@@ -1,7 +1,7 @@
 {
     'name': 'WhatsApp Connector Web',
     'version': '2.0.4',
-    'author': 'Odoo Mates, leapai.ai',
+    'author': 'leapai.ai',
     'category': 'Marketing',
     'description': 'Send WhatsApp messages and PDFs from Odoo through WhatsApp Web, open in another tab, with the '
                    'browser extension.\n\n'

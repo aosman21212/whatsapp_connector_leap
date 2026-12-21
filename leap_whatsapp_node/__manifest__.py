@@ -1,7 +1,7 @@
 {
     'name': 'WhatsApp Connector Server Session',
     'version': '1.0.1',
-    'author': 'Odoo Mates, leapai.ai',
+    'author': 'leapai.ai',
     'category': 'Marketing',
     'description': 'Connect a WhatsApp number by scanning a QR code shown directly in Odoo, with no browser '
                    'extension to install: the server itself keeps the WhatsApp Web session (via a local Node.js '

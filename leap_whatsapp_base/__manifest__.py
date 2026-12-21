@@ -1,7 +1,7 @@
 {
     'name': 'WhatsApp Connector Base leapai.ai',
     'version': '2.0.6',
-    'author': 'Odoo Mates, leapai.ai',
+    'author': 'leapai.ai',
     'category': 'Marketing',
     'description': 'WhatsApp in the Social Inbox: templates, composer and messages for any document, ready for any '
                    'WhatsApp provider.\n\n'

@@ -1,7 +1,7 @@
 {
     'name': 'Social Inbox',
     'version': '1.0.4',
-    'author': 'Odoo Mates, leapai.ai',
+    'author': 'leapai.ai',
     'category': 'Marketing',
     'description': 'One inbox in Discuss for the chats of your customers: accounts, contacts, conversations, '
                    'message status, receipts and reactions, ready for any messaging channel and provider.\n\n'
